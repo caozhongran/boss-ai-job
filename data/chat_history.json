@@ -1,0 +1,3998 @@
+{
+  "a92edeac2591676103F-2dS8F1BR:31147211": [
+    {
+      "role": "user",
+      "content": "您好，看了您的简历觉得很优秀，我们属于驻场的岗位，要求学信网可查的学历，考虑吗，可以发一下简历吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T05:30:16.766Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T05:30:16.766Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我们是驻场京东的岗位，考虑吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T05:38:35.738Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T05:39:36.198Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T05:39:36.199Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我们这边项目可能会加班，具体看项目组，周一到周五基本都是早9点到晚上9点半或者10点，项目忙的话 ，周末可能也需要加班一天，这种加班程度可以接受嘛？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T05:50:55.763Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T05:51:17.749Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T05:51:17.750Z"
+      }
+    }
+  ],
+  "5528b47d8166962303J509i_FlRX:31147211": [
+    {
+      "role": "user",
+      "content": "你好，我们正在招前端开发工程师，你可以看下职位信息哈，要是感兴趣，可以随时回复我~",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T05:39:21.869Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T05:39:21.869Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "是只考虑自研和甲方吗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T05:40:01.737Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T05:40:01.737Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "是只考虑自研和甲方吗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T05:40:01.753Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "团队规模大概多少？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T05:40:01.753Z"
+      }
+    }
+  ],
+  "3f99438bcc88d3d203F509-6GVVV:31147211": [
+    {
+      "role": "user",
+      "content": "有B2B企业采购、招投标、采购供应链系统开发经验吗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T05:49:11.744Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T05:49:11.744Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我们这边是外派，外派您考虑吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T05:50:16.731Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "B2B系统没有直接开发经验，但采购系统类似后台管理系统，我做过类似的中后台项目。请问这个岗位是自研还是外派？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T05:50:48.184Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "外派",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T05:50:59.741Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T05:51:34.344Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T05:51:34.345Z"
+      }
+    }
+  ],
+  "adace77aea7258a803J709m5FVZX:31147211": [
+    {
+      "role": "user",
+      "content": "感谢您的关注和投递，但当前职位需要与您背景不太相符的资质。祝您在BOSS直聘找到更合适的工作！",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T05:52:22.744Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T05:52:22.745Z"
+      }
+    }
+  ],
+  "aec034a970c675fa03F729m9EltS:31147211": [
+    {
+      "role": "user",
+      "content": "你好，看了你的基础信息，很感兴趣，也很期待和你进一步沟通下这个岗位，方便发一份简历过来吗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T05:54:28.788Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T05:54:28.789Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "湿的",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T05:54:41.744Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "是的",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T05:54:56.743Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，我发简历给您。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T05:55:51.195Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "对方已同意，您的附件简历已发送给对方",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:17:18.745Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "工作地点和团队规模能说一下吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:18:08.995Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "您目前在北京吗，如果简历筛选通过可以参加线下面试嘛",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:18:16.740Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "工作地点我期望在北京、天津或苏州，团队规模希望研发团队20人以上。我现在在北京工作，如果简历通过可以参加线下面试。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:18:41.383Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "对的",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T01:59:49.325Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，期待您的反馈。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T02:00:44.108Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问您下周二下午三点钟有时间来公司参加面试吗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:00:45.314Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "有，下周二下午三点我可以参加。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T02:01:12.068Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好，那我给您发个面试邀请",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:01:25.313Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，收到面试邀请。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T02:01:36.433Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "四点方便嘛",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:01:47.363Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "四点也可以，没问题。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T02:02:00.473Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我们都是线下面试哈",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:23:06.330Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，明白。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T02:23:30.080Z"
+      }
+    }
+  ],
+  "c7fbdd53180741dd03F52N64ElBX:31147211": [
+    {
+      "role": "user",
+      "content": "是自研",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:28:17.740Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:28:17.740Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "您目前在职还是离职呢？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:28:24.744Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我目前在岗，正在看新机会。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:28:33.199Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "9-18:30，双休，是否加班看项目的紧急程度",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:29:02.743Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "您目前大概住在北京哪里呢？我们在地铁10号线安贞门站，距离方便吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:29:07.743Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "距离没问题，安贞门站通勤挺方便的。对了，想了解下咱们研发团队规模大概多少人？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:29:31.061Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "北京这边产研30多人",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:31:51.744Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "团队规模符合我的期望。那公司整体有多少人呢？我比较看重100人以上的平台。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:32:26.820Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "对方已同意，您的附件简历已发送给对方",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:32:37.738Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "北京有40多人，北京主要是移动医疗业务的产研为主+部分业务，总部在广州，上海，成都，武汉，香港都有分公司，集团不到900人",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:33:44.741Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "集团规模符合我的期望。我这边可以随时安排面试，您看方便吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:34:13.901Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "您现在看机会预期薪资大概多少呢",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:34:48.763Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "薪资期望在您发布的18-30K范围内，具体可以面议。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:35:01.723Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "离职大概需要多久呢",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:35:07.744Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我这边离职需要一个月左右。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:35:22.867Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，了解。我先把简历和情况给部门推荐下，如果符合，再跟您约面试",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:35:58.747Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，您先推进。我这边保持在线，随时可以沟通进展。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:36:12.339Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "OK",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:36:19.735Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:37:01.670Z"
+      }
+    }
+  ],
+  "91eeb4ff9e5d2d8903J43d21FlZT:31147211": [
+    {
+      "role": "user",
+      "content": "\b\u0001\u0012\u00031.3\u001a�\u0006\n�\u0001\b��\u0010\u0012\t邓女士\u001a�\u0001https://img.bosszhipin.com/beijin/upload/avatar/20250212/607f1f3d68754fd09ec35acf7bbc6b1a8712e4956e960fd1fca1abf7e5076f2ef0a24c5a022c4974_s.jpg.webp\"\u0018北京思纽教育科技(\u00000\u00038\u0000\u0012�\u0001\bˉ�\u000e\u0012\t曹中冉\u001a�\u0001https://img.bosszhipin.com/beijin/mcs/useravatar/20190227/a762ebf85cd2426a2c28305d816f1c019c71fb38ec54877c4e1eb109d6aec5a7_s.png\"\u0000(\u00000\u00008\u0000\u0018\u0001 ������6(���υ32�\u0002\b\u0007\u0010\u0001J�\u0002\n3我想要一份您的附件简历，您是否同意\u0012[\n\u0006同意\u0012Obosszp://bosszhipin.app/openwith?type=sendaction&uid=35069920&aid=38&extends={}\u0018\u0000\u0012[\n\u0006拒绝\u0012Obosszp://bosszhipin.app/openwith?type=sendaction&uid=35069920&aid=39&extends={}\u0018\u0001\u0018\u0000 \u0000(\u00022\u00008\u0000B\u0000J\u0000R\u0000X\u0000b\u0002{}j\u0000Z\u0000�\u0001\u00018\u0000@\u0000J=邓女士:我想要一份您的附件简历，您是否同意P\u0000X\u0000`\u0000h\u0000p\u0000x��\u0004�\u0001\u000f240503608010243�\u0001\r�\u0001�\u00018uy9xT-p6lCzq-g1bBCxYzxwSyScxur3N1AFXHpmGPP40FEU8n_py-ARZqydVkuSBrsWEeILS1n6WfeSfpDZSlyD6APLSDX_C-5lCsdEloNplc6ggk0-mPnbqnIygTbvwpI~",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:11:43.072Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:11:43.074Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "对的",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:11:50.552Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作地点在哪里？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:12:44.272Z"
+      }
+    }
+  ],
+  "d586612e926dbeac03d50t-0GFZX:31147211": [
+    {
+      "role": "user",
+      "content": "不是的",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:12:14.731Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:12:14.732Z"
+      }
+    }
+  ],
+  "b754dbb0264c38a303J509y6FlFW:31147211": [
+    {
+      "role": "user",
+      "content": "你好，刚刚查看了你的简历，方便聊聊吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:22:58.772Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:22:58.773Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我们是北京联合利泰科技有限公司，主要做IT技术人才外包，这个是快手合作的，外派到快手--互联网行业，早10：30-晚7：30双休, 入职缴纳社保公积金，社保基数6821，公积金是6000的5%，远程电脑视频面试，可能会有笔试，偶尔有加班，加班的话有餐补，在北京万家灯火大厦或者元中心职场都在西二旗，公司有食堂，健身房，您考虑我们吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:29:58.746Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？加班多吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:29:58.747Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "\b\u0001\u0012\u00031.3\u001a�\u0006\n�\u0001\b���\u0012\u0012\u0006李放\u001a�\u0001https://img.bosszhipin.com/beijin/upload/avatar/20250630/607f1f3d68754fd011b534c448479f9734f370afb4beca2bb3112344a576e8f85c29e2c6b799f523_s.jpg.webp\"\f联想利泰(\u00000\u00038\u0000\u0012�\u0001\bˉ�\u000e\u0012\t曹中冉\u001a�\u0001https://img.bosszhipin.com/beijin/mcs/useravatar/20190227/a762ebf85cd2426a2c28305d816f1c019c71fb38ec54877c4e1eb109d6aec5a7_s.png\"\u0000(\u00000\u00008\u0000\u0018\u0001 ������6(�ӘЅ32�\u0002\b\u0007\u0010\u0001J�\u0002\n3我想要一份您的附件简历，您是否同意\u0012[\n\u0006同意\u0012Obosszp://bosszhipin.app/openwith?type=sendaction&uid=39798552&aid=38&extends={}\u0018\u0000\u0012[\n\u0006拒绝\u0012Obosszp://bosszhipin.app/openwith?type=sendaction&uid=39798552&aid=39&extends={}\u0018\u0001\u0018\u0000 \u0000(\u00022\u00008\u0000B\u0000J\u0000R\u0000X\u0000b\u0002{}j\u0000Z\u0000�\u0001\u00018\u0000@\u0000J:李放:我想要一份您的附件简历，您是否同意P\u0000X\u0000`\u0000h\u0000p\u0000x��\u0004�\u0001\u000f240508150285315�\u0001\r�\u0001�\u0001x7ODjFl2acsGh-V1BRPs7x_7RiLEeN5L_LwuRJ-Y6kPcx0KqdptjX5q0frc59WVeHYIjY3DgrT-TnJh4IeBu38-n3_CccDqmdlymeWM5vtjdhyupXEVw-mJ4znqqRvcotiY~",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:30:12.740Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:30:53.696Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:30:53.698Z"
+      }
+    }
+  ],
+  "d0575b8b6d8cf54b03J63924FFpU:31147211": [
+    {
+      "role": "user",
+      "content": "你好，最近有找到心仪工作不，我们正在招闪购-高级前端工程师（供应链物流方向），感兴趣的话可以详细聊一下哈",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:26:17.778Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:26:17.779Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "美团正式岗位~",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:26:31.744Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "这个岗位方向我挺感兴趣的。工作地点是在北京、天津还是苏州？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:26:47.148Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "成都考虑吗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:26:54.732Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "成都暂时不考虑哈，我只关注北京、天津和苏州的机会。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:27:01.800Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:27:01.800Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "\b\u0001\u0012\u00031.3\u001a�\u0006\nT\b�̀�\u0002\u0012\t杨女士\u001a3https://img.bosszhipin.com/boss/avatar/avatar_2.png\"\u0006美团(\u00020\u00038\u0000\u0012�\u0001\bˉ�\u000e\u0012\t曹中冉\u001a�\u0001https://img.bosszhipin.com/beijin/mcs/useravatar/20190227/a762ebf85cd2426a2c28305d816f1c019c71fb38ec54877c4e1eb109d6aec5a7_s.png\"\u0000(\u00000\u00008\u0000\u0018\u0001 ������6(��Ѕ32�\u0002\b\u0007\u0010\u0001J�\u0002\n3我想要一份您的附件简历，您是否同意\u0012\\\n\u0006同意\u0012Pbosszp://bosszhipin.app/openwith?type=sendaction&uid=601892603&aid=38&extends={}\u0018\u0000\u0012\\\n\u0006拒绝\u0012Pbosszp://bosszhipin.app/openwith?type=sendaction&uid=601892603&aid=39&extends={}\u0018\u0001\u0018\u0000 \u0000(\u00022\u00008\u0000B\u0000J\u0000R\u0000X\u0000b\u0002{}j\u0000Z\u0000�\u0001\u00018\u0000@\u0000J=杨女士:我想要一份您的附件简历，您是否同意P\u0000X\u0000`\u0000h\u0000p\u0000x��\u0004�\u0001\u000f240507424032516�\u0001\r�\u0001�\u0001yxyIrVtGIxljT-X1gTDudepT-MDkjZwPaaT9dgLq7aqEHY4WBnAvqHNpO8QWezwf2Tt-svKkcnODaEsNDn3RqGOQHs7EhdpkT0Ak42p_xBVT2sTowBkvFyvhTj5wWRbm3CGA",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:27:14.737Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:27:41.978Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:27:41.979Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "您是东北林业大学统招全日制本科学历吗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:28:25.733Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我们没有学历限制，只看经历匹不匹配岗位~",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:35:38.735Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:36:21.743Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:36:21.745Z"
+      }
+    }
+  ],
+  "3152c891cf51396303J53967EFtQ:31147211": [
+    {
+      "role": "user",
+      "content": "Hi，看了您的过往经历感觉您比较符合我们的职位要求，方便聊一聊吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:34:28.770Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:34:28.771Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "外包北京邮储的，合同三年起签，早八点半到下午五点半，六险一金全额缴纳，双休，不加班",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:34:55.745Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？加班多吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:34:55.746Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "不多",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:35:33.742Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "您好，这个岗位是外包性质吗？我想了解下薪资范围和团队规模，研发团队大概多少人？公司规模多大？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:36:09.956Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "是外包的",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:36:35.743Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "但是项目长期稳定的",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:36:42.742Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "是外包的话，薪资范围能到多少？另外研发团队人数和公司规模方便说下吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:36:55.620Z"
+      }
+    }
+  ],
+  "4e3fd88babc49f5303J539S_GVFY:31147211": [
+    {
+      "role": "user",
+      "content": "你好，我们是数诚启航正在以11-14K的薪资招聘前端高级，看了你的简历，觉得与我们的岗位要求非常匹配～盼进一步沟通～",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T06:36:11.775Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T06:36:11.776Z"
+      }
+    }
+  ],
+  "e48624a3585c651403J62N61GVVU:31147211": [
+    {
+      "role": "user",
+      "content": "你好，我认真看了你的简历，觉得非常适合我们这边的中级前端开发这个岗位，希望能和你进一步沟通一下，不知道你是否有兴趣",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:19:42.782Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:19:42.783Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "外包岗位，目前已停止招聘",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:22:35.776Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？加班多吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:22:35.778Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "几乎不加班，加班会支付加班费，但是目前该岗位人选已足够，现在在招只有Java岗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:24:20.737Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "几乎不加班，加班会支付加班费，但是目前该岗位人选已足够，现在在招只有Java岗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:24:20.748Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，了解了，既然前端岗位已招满，我暂时不考虑Java岗哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:24:46.466Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:24:46.467Z"
+      }
+    }
+  ],
+  "555b7ddf9ad3c3a01H1909q9E1tY:31147211": [
+    {
+      "role": "user",
+      "content": "你好，刚刚查看了你的简历，方便聊聊吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:19:45.350Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:19:45.352Z"
+      }
+    }
+  ],
+  "b8fd1ed48a7dbfb103F52di4FVdQ:31147211": [
+    {
+      "role": "user",
+      "content": "你好，我们江苏高猎企业管理正在诚聘前端开发工程师（医疗），可以聊聊吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:22:23.063Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:22:23.065Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "您说的自研是指不带团队的吗还是什么意思啊。我没太懂、",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:23:05.746Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:23:05.748Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "您说的自研是指不带团队的吗还是什么意思啊。我没太懂、",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:23:05.777Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "团队规模大概多少？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:23:05.779Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "规模目前不到50人，因为企业也算是一个初创企业，具体的 上班时间企业当时确实没有和我们对接到",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:25:22.743Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:25:41.293Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:25:41.294Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "对方已同意，您的附件简历已发送给对方",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:40:59.745Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "对方已同意，您的附件简历已发送给对方",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:40:59.756Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:41:49.458Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:41:49.459Z"
+      }
+    }
+  ],
+  "8333389b27a92e5f1HB62NS9F1RV:31147211": [
+    {
+      "role": "user",
+      "content": "曹中冉你好，看过你的简历，方便聊聊么",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:30:26.769Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:30:26.770Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "曹中冉你好，看过你的简历，方便聊聊么",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:30:26.784Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "您好，方便的。请问是什么岗位呢？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:30:37.208Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "自研的",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:30:58.731Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:30:58.732Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "自研的",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:30:58.746Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "团队规模大概多少？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:30:58.747Z"
+      }
+    }
+  ],
+  "932c2104d717c0b003F53t68FVZT:31147211": [
+    {
+      "role": "user",
+      "content": "\b\u0001\u0012\u00031.3\u001a�\u0006\n�\u0001\b����\u0001\u0012\t许女士\u001a�\u0001https://img.bosszhipin.com/beijin/upload/avatar/20250621/607f1f3d68754fd06a8b4fa9636fc81422bc3e709ddb50a682f71e4ae0330c0c4cb07e5ba105adc2_s.jpg.webp\"\f云辉控股(\u00000\u00038\u0000\u0012�\u0001\bˉ�\u000e\u0012\t曹中冉\u001a�\u0001https://img.bosszhipin.com/beijin/mcs/useravatar/20190227/a762ebf85cd2426a2c28305d816f1c019c71fb38ec54877c4e1eb109d6aec5a7_s.png\"\u0000(\u00000\u00008\u0000\u0018\u0001 �̫���6(��ԅ32�\u0002\b\u0007\u0010\u0001J�\u0002\n3我想要一份您的附件简历，您是否同意\u0012\\\n\u0006同意\u0012Pbosszp://bosszhipin.app/openwith?type=sendaction&uid=509721770&aid=38&extends={}\u0018\u0000\u0012\\\n\u0006拒绝\u0012Pbosszp://bosszhipin.app/openwith?type=sendaction&uid=509721770&aid=39&extends={}\u0018\u0001\u0018\u0000 \u0000(\u00022\u00008\u0000B\u0000J\u0000R\u0000X\u0000b\u0002{}j\u0000Z\u0000�\u0001\u00018\u0000@\u0000J=许女士:我想要一份您的附件简历，您是否同意P\u0000X\u0000`\u0000h\u0000p\u0000x��\u0004�\u0001\u000f240542856922626�\u0001\r�\u0001�\u0001FqOZk1ru_Tf2m-r1heFMgCVmffUQzVhFGwmGSr9iH-v2h1YIeQe2eKyFjBw4c0z0BrDmJJe_o5Og6EraYfpjhJeB4yLM5MuvoQjoDUfN4XirvzRS81klT4FJEQQ3On3fywjM",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:51:25.745Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:51:25.746Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "\b\u0001\u0012\u00031.3\u001a�\u0006\n�\u0001\b����\u0001\u0012\t许女士\u001a�\u0001https://img.bosszhipin.com/beijin/upload/avatar/20250621/607f1f3d68754fd06a8b4fa9636fc81422bc3e709ddb50a682f71e4ae0330c0c4cb07e5ba105adc2_s.jpg.webp\"\f云辉控股(\u00000\u00038\u0000\u0012�\u0001\bˉ�\u000e\u0012\t曹中冉\u001a�\u0001https://img.bosszhipin.com/beijin/mcs/useravatar/20190227/a762ebf85cd2426a2c28305d816f1c019c71fb38ec54877c4e1eb109d6aec5a7_s.png\"\u0000(\u00000\u00008\u0000\u0018\u0001 �̫���6(��ԅ32�\u0002\b\u0007\u0010\u0001J�\u0002\n3我想要一份您的附件简历，您是否同意\u0012\\\n\u0006同意\u0012Pbosszp://bosszhipin.app/openwith?type=sendaction&uid=509721770&aid=38&extends={}\u0018\u0000\u0012\\\n\u0006拒绝\u0012Pbosszp://bosszhipin.app/openwith?type=sendaction&uid=509721770&aid=39&extends={}\u0018\u0001\u0018\u0000 \u0000(\u00022\u00008\u0000B\u0000J\u0000R\u0000X\u0000b\u0002{}j\u0000Z\u0000�\u0001\u00018\u0000@\u0000J=许女士:我想要一份您的附件简历，您是否同意P\u0000X\u0000`\u0000h\u0000p\u0000x��\u0004�\u0001\u000f240542856922626�\u0001\r�\u0001�\u0001FqOZk1ru_Tf2m-r1heFMgCVmffUQzVhFGwmGSr9iH-v2h1YIeQe2eKyFjBw4c0z0BrDmJJe_o5Og6EraYfpjhJeB4yLM5MuvoQjoDUfN4XirvzRS81klT4FJEQQ3On3fywjM",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:51:25.763Z"
+      }
+    }
+  ],
+  "94ad6a857f7af1951Hx80tS4EVFX:31147211": [
+    {
+      "role": "user",
+      "content": "你好，我们正在诚招前端开发工程师，想跟你沟通一下",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-30T08:51:53.513Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-30T08:51:53.514Z"
+      }
+    }
+  ],
+  "9ae3c10da1cc556703Fy09y1FFNS:1": [
+    {
+      "role": "user",
+      "content": "目前需求的话是长期稳定的，主要做前端开发这块，比较希望有uniapp这方面的经验和小程序经验",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:21:11.188Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:21:11.195Z"
+      }
+    }
+  ],
+  "ed3658778ac9e72a1HV82N69EVNW:31147211": [
+    {
+      "role": "user",
+      "content": "外包",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:21:58.739Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？加班多吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:21:58.740Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "外包",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:21:58.758Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "工作节奏和加班情况能具体介绍一下吗？还有，工作地点是哪里？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:22:42.121Z"
+      }
+    }
+  ],
+  "b59384a4fe7471e21HB53NS8FVFS:31147211": [
+    {
+      "role": "user",
+      "content": "外包",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:30:08.734Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？加班多吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:30:08.735Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "外包",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:30:08.758Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "华为项目 适中吧",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:30:21.727Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "工作地点在北京还是哪里？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:31:03.943Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我们苏州，杭州和上海都在招前端开发",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:31:31.731Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我对工作节奏要求适中，能接受合理加班。苏州地点我可以考虑，聊聊岗位详情？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:32:36.050Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "您说",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:33:56.736Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "您说",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:33:56.746Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "\b\u0001\u0012\u00031.3\u001a�\u0006\n�\u0001\b���(\u0012\t宋女士\u001a�\u0001https://img.bosszhipin.com/beijin/upload/avatar/20231012/607f1f3d68754fd0f23e294309fa8f1a690dba65505f761596a9fddfbfe0b9cb4ba6ad1aa13e48d4_s.jpg.webp\"\f中软国际(\u00000\u00038\u0000\u0012�\u0001\bˉ�\u000e\u0012\t曹中冉\u001a�\u0001https://img.bosszhipin.com/beijin/mcs/useravatar/20190227/a762ebf85cd2426a2c28305d816f1c019c71fb38ec54877c4e1eb109d6aec5a7_s.png\"\u0000(\u00000\u00008\u0000\u0018\u0001 ������6(�����32�\u0002\b\u0007\u0010\u0001J�\u0002\n3我想要一份您的附件简历，您是否同意\u0012[\n\u0006同意\u0012Obosszp://bosszhipin.app/openwith?type=sendaction&uid=85256172&aid=38&extends={}\u0018\u0000\u0012[\n\u0006拒绝\u0012Obosszp://bosszhipin.app/openwith?type=sendaction&uid=85256172&aid=39&extends={}\u0018\u0001\u0018\u0000 \u0000(\u00022\u00008\u0000B\u0000J\u0000R\u0000X\u0000b\u0002{}j\u0000Z\u0000�\u0001\u00018\u0000@\u0000J=宋女士:我想要一份您的附件简历，您是否同意P\u0000X\u0000`\u0000h\u0000p\u0000x��\u0004�\u0001\u000f240789264458754�\u0001\r�\u0001�\u0001hyfwUmKd8FA8L-M1Tmj8sUui_JI6N_bxtO6fuRYNaRK1Tbcmk9xlPXANlUcDCrzFdkbF9GD8-3zuN6dC_ShbgvPqAXAs1j39Kma0hPONr3zd-5SjqbSyMOk2JSmoYilImHA~",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:34:03.743Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我对苏州岗位感兴趣，能先了解下薪资范围和团队详情吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:35:16.873Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "您期望薪资什么范围呢",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:35:46.733Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我期望15k以上，具体可以面议。能了解下团队规模和项目情况吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:36:02.759Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我们薪资应该达不到您期望薪资范围呢",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:17:27.748Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "薪资达不到的话，暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:17:39.462Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:17:39.463Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "这个部门暂时大概几十个人吧",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:17:55.741Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:18:17.943Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:18:17.944Z"
+      }
+    }
+  ],
+  "5931ada88a01395e03B50ti-FFRT:31147211": [
+    {
+      "role": "user",
+      "content": "你好，看了你的在线简历，与我们招聘岗位非常匹配，所以对你也比较感兴趣。请问你现在方便吗？我们可以简单聊下吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:36:34.783Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:36:34.784Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "你好，看了你的在线简历，与我们招聘岗位非常匹配，所以对你也比较感兴趣。请问你现在方便吗？我们可以简单聊下吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:36:34.829Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "现在方便，可以聊下。请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:36:47.127Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "你好，我们公司是经营天津的商业地产，主要招聘商业顾问。您现在是离职了吗？方便过来面试详谈吗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:37:04.732Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "你好，我们公司是经营天津的商业地产，主要招聘商业顾问。您现在是离职了吗？方便过来面试详谈吗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:37:04.741Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:37:15.220Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:37:15.222Z"
+      }
+    }
+  ],
+  "04f56778ce8e151b03J-29u5EFFW:31147211": [
+    {
+      "role": "user",
+      "content": "这个是前端的岗位，需要有vue、react的项目经验",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:45:59.744Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，我6年前端经验，Vue和React都深度使用过。请问咱们这个岗位是公司自研产品吗？另外，工作地点在北京吗？团队大概多少人？合适的话我发您详细简历。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:46:15.137Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "对方已同意，您的附件简历已发送给对方",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:46:41.729Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "对方已同意，您的附件简历已发送给对方",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:46:41.738Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:46:56.271Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "咱们的学历是全日制统招本科吗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:47:01.732Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "是的，我是统招本科。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:47:20.993Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "哪个是react的项目经验",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:47:31.735Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "哪个是react的项目经验",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:47:31.745Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我最近参与的一个项目是使用React开发的企业后台管理系统，负责前端架构和功能实现。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:48:02.711Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "\b\u0001\u0012\u00031.3\u001a�\u0007\n]\b��Ն\u0002\u0012\t韩女士\u001a3https://img.bosszhipin.com/boss/avatar/avatar_3.png\"\u000f凡简大数据(\u00030\u00038\u0000\u0012�\u0001\bˉ�\u000e\u0012\t曹中冉\u001a�\u0001https://img.bosszhipin.com/beijin/mcs/useravatar/20190227/a762ebf85cd2426a2c28305d816f1c019c71fb38ec54877c4e1eb109d6aec5a7_s.png\"\u0000(\u00000\u00008\u0000\u0018\u0001 ������6(կ��32�\u0003\b\u0003\u0010\u0001*�\u0003\u0012�\u0001\n�\u0001https://imgaz.bosszhipin.com/beijin/zp/chat/file/20250731/ff9281aff23153df76b771f15d2bbc62e8752d3eab1c07ce8d4db7e332b6d279d65c39a9affeaa2c_s.png.webp?auth_key=1753926480-0-ed8115e1baa02ba81HV739q_EVM~-819ca6d6bd97064591972ac8a1cc25a1\u0010�\u0001\u0018�\u0001\u001a�\u0001\n�\u0001https://imgaz.bosszhipin.com/beijin/zp/chat/file/20250731/ff9281aff23153df76b771f15d2bbc62e8752d3eab1c07ce8d4db7e332b6d279d65c39a9affeaa2c.png.webp?auth_key=1753926480-0-ed8115e1baa02ba81HV739q_EVM~-04f3676a6abae1b032967782a871a46c\u0010�\u0005\u0018�\u0004Z\u00008\u0000@\u0000J\u001b韩女士发来一张图片P\u0000X���Є�7`\u0000h\u0000p\u0000x\u0000�\u0001�\u0001OR6J6GjWFhdY1-v1uBLhlnafLqsgmuKUEfVkghBdY5GXRAF06E8Ufdsx9A7mDXWykjyh4UThgPb8pOPsk_BU2sBM1gSvdIDg3qH1Fi_WppIap3S1R4EFzSlK_bZA5CVT2zUC",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:48:28.729Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "\b\u0001\u0012\u00031.3\u001a�\u0007\n]\b��Ն\u0002\u0012\t韩女士\u001a3https://img.bosszhipin.com/boss/avatar/avatar_3.png\"\u000f凡简大数据(\u00030\u00038\u0000\u0012�\u0001\bˉ�\u000e\u0012\t曹中冉\u001a�\u0001https://img.bosszhipin.com/beijin/mcs/useravatar/20190227/a762ebf85cd2426a2c28305d816f1c019c71fb38ec54877c4e1eb109d6aec5a7_s.png\"\u0000(\u00000\u00008\u0000\u0018\u0001 ������6(կ��32�\u0003\b\u0003\u0010\u0001*�\u0003\u0012�\u0001\n�\u0001https://imgaz.bosszhipin.com/beijin/zp/chat/file/20250731/ff9281aff23153df76b771f15d2bbc62e8752d3eab1c07ce8d4db7e332b6d279d65c39a9affeaa2c_s.png.webp?auth_key=1753926480-0-ed8115e1baa02ba81HV739q_EVM~-819ca6d6bd97064591972ac8a1cc25a1\u0010�\u0001\u0018�\u0001\u001a�\u0001\n�\u0001https://imgaz.bosszhipin.com/beijin/zp/chat/file/20250731/ff9281aff23153df76b771f15d2bbc62e8752d3eab1c07ce8d4db7e332b6d279d65c39a9affeaa2c.png.webp?auth_key=1753926480-0-ed8115e1baa02ba81HV739q_EVM~-04f3676a6abae1b032967782a871a46c\u0010�\u0005\u0018�\u0004Z\u00008\u0000@\u0000J\u001b韩女士发来一张图片P\u0000X���Є�7`\u0000h\u0000p\u0000x\u0000�\u0001�\u0001OR6J6GjWFhdY1-v1uBLhlnafLqsgmuKUEfVkghBdY5GXRAF06E8Ufdsx9A7mDXWykjyh4UThgPb8pOPsk_BU2sBM1gSvdIDg3qH1Fi_WppIap3S1R4EFzSlK_bZA5CVT2zUC",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:48:28.738Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "收到图片了，我会查看。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:49:23.559Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "对方已同意，您的附件简历已发送给对方",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:49:24.735Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "对方已同意，您的附件简历已发送给对方",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:49:24.751Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，收到了。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:50:11.918Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "没看到react的技术体现",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:50:40.731Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我在那个项目中使用了React hooks、Redux进行状态管理，并优化了组件渲染性能。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:51:12.637Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "感谢您的投递，但是很抱歉我们正在寻找其他背景的候选人。祝您在BOSS直聘找到完美的工作机会！",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:51:14.728Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，理解，也祝您找到合适的人选。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:51:34.759Z"
+      }
+    }
+  ],
+  "47c22b19e2f6785403J53Nq-EVVV:31147211": [
+    {
+      "role": "user",
+      "content": "你好，我们正在诚聘前端开发工程师，有兴趣聊聊吗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:50:38.766Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:50:38.767Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "你好，我们正在诚聘前端开发工程师，有兴趣聊聊吗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:50:38.783Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "有兴趣。请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:50:48.276Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "是否使用过next js开发过前端项目？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:54:32.738Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "是否使用过next js开发过前端项目？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:54:32.751Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "没有使用过Next.js开发过项目。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:55:00.567Z"
+      }
+    }
+  ],
+  "f430b1c3c11b9e9803J-2926GVZR:31147211": [
+    {
+      "role": "user",
+      "content": "你好，我公司正在北京寻找具有3-5年经验的web前端开发北京，薪金11-16K，能求一份你的简历吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:51:07.772Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:51:07.773Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "你好，我公司正在北京寻找具有3-5年经验的web前端开发北京，薪金11-16K，能求一份你的简历吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:51:07.791Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:51:30.318Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "Hi我们招长期驻场瑞众保险的岗位，工作地丰台区凤凰嘴街 2 号院 岗位要求学历为统招专科及以上且学信网可查，推荐需带学信网截图（大专本科硕士学历对应的截图若有都要提供 ）\n面试流程一面现场笔试，二面现场面试，地点均在丰台区\n烦请您提供身份证号码、户籍地、目前居住地、薪资要求、离职情况、面试通过后最快到岗时间 ，可直接以文字形式发给我，补充学信网截图。这些信息需要录入简历模版并上传至内网系统辛苦配合 感谢理解",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:28:23.738Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:29:12.330Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:29:12.332Z"
+      }
+    }
+  ],
+  "45409329bbcd5a3e03J53Nq1GVNS:31147211": [
+    {
+      "role": "user",
+      "content": "哈喽！你好，还在看工作机会嘛，有时间方便聊聊吗，你这边想找什么样的工作呢",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:58:07.770Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T01:58:07.771Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "不是哦",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:59:34.732Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "华为岗位",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T01:59:36.728Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "哈喽，还在看机会。我想找前端开发的工作，希望是自研岗位。既然这个岗位不是自研，那我暂时不考虑了。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:00:32.858Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:00:32.860Z"
+      }
+    }
+  ],
+  "c3498db0781f5bf403J529-7FlZX:31147211": [
+    {
+      "role": "user",
+      "content": "你好，我们云泰智能科技正在诚聘web前端高级工程师，可以聊聊吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:17:34.766Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:17:34.767Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "你好，我们云泰智能科技正在诚聘web前端高级工程师，可以聊聊吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:17:34.820Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "可以聊聊。请问这个岗位是自研的吗？工作地点在哪里？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:18:05.298Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "您好这个是项目短期招聘，面试和后期工作都需要到现场，大约2个月左右&nbsp; 可以接受吗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:22:10.738Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑短期项目，我在找长期稳定的自研岗位。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:22:23.698Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:22:23.701Z"
+      }
+    }
+  ],
+  "7c79b3d6bc9cf3451HNy2Nm9GFpY:31147211": [
+    {
+      "role": "user",
+      "content": "是的",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:18:24.735Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:18:24.737Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "是的",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:18:24.755Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，了解。那工作地点是在北京、天津或苏州吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:18:50.637Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "北京",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:23:26.732Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的。团队规模大概多少人？公司这边研发团队有20人以上吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:23:43.801Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "公司 2000人左右",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:23:54.727Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "公司 2000人左右",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:23:54.737Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "研发200人左右",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:24:00.738Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，研发团队200人规模符合我的期望。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:24:32.384Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "对方已同意，您的附件简历已发送给对方",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:26:11.731Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，简历已发送给您，期待后续沟通。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:26:56.526Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "对方已同意，您的附件简历已发送给对方",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:40:03.737Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，收到。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:40:29.956Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "对方已同意，您的附件简历已发送给对方",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:40:29.967Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，收到。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:40:45.694Z"
+      }
+    }
+  ],
+  "33593c7cc3a0a8d903J53N60FVFY:31147211": [
+    {
+      "role": "user",
+      "content": "外包",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:30:00.728Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？加班多吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:30:00.730Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "外包",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:30:00.747Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我比较关注工作生活平衡，希望加班少一点。能具体说说这个岗位的情况吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:30:46.234Z"
+      }
+    }
+  ],
+  "e5a54e4685275ec01HN83NW6EVZT:31147211": [
+    {
+      "role": "user",
+      "content": "你好，刚刚看了你的简历，觉得你很适合我们的岗位，不知道你方不方便聊一聊呢",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:33:01.781Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:33:01.783Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "你好，刚刚看了你的简历，觉得你很适合我们的岗位，不知道你方不方便聊一聊呢",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:33:01.802Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "人力外包",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:33:12.730Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？加班多吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:33:12.732Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "人力外包",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:33:12.748Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:33:26.959Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:33:26.961Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "不是自研",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:34:00.732Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "不是自研",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:34:00.743Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "方便聊的，请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:34:09.912Z"
+      }
+    }
+  ],
+  "e890ec1156ce9f4003F42tS8FVJZ:31147211": [
+    {
+      "role": "user",
+      "content": "对方已同意，您的附件简历已发送给对方",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:38:41.735Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，外包岗位不太符合我的职业规划。如果是自研团队的话我们可以再聊聊。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:39:01.527Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:39:01.529Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "对方已同意，您的附件简历已发送给对方",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:39:48.748Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "对方已同意，您的附件简历已发送给对方",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:39:48.762Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:39:59.662Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:39:59.664Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "航信是传统的IT类公司，做的都是传统民航领域项目 既是央企 也是国企 长期稳定项目",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:40:02.736Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:40:49.117Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:40:49.119Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "下雨天五点多就让回家了",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:40:49.135Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "谢谢介绍。不过外包岗位还是不太符合我的职业规划，我更倾向于自研团队的机会。有机会再合作吧。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:41:42.539Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:41:42.541Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "而且航信长期稳定 央国企有保障 这些不是画饼 是真的[捂脸]",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:42:28.739Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "而且航信长期稳定 央国企有保障 这些不是画饼 是真的[捂脸]",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:42:28.752Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "谢谢您的说明，不过我对外包岗位不太感兴趣，更倾向于自研团队的机会。有机会再合作吧。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:42:59.235Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:42:59.237Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "考虑吗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T03:03:39.738Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T03:04:15.601Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T03:04:15.603Z"
+      }
+    }
+  ],
+  "5bdfe430e2e09d0d03J-29u6EFdX:31147211": [
+    {
+      "role": "user",
+      "content": "你好，我认真看了你的简历，觉得非常适合我们这边的前端开发工程师这个岗位，希望能和你进一步沟通一下，不知道你是否有兴趣",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:47:02.792Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:47:02.794Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "您好，我们这个岗位是长期稳定的外包岗位，请问您这边可以接受吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:51:00.742Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？加班多吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:51:00.745Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "您好，我们这个岗位是长期稳定的外包岗位，请问您这边可以接受吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:51:00.764Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:51:14.565Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:51:14.567Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "偶尔加班",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:51:28.741Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "偶尔加班",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:51:28.752Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "\b\u0001\u0012\u00031.3\u001a�\u0006\n�\u0001\b����\u0002\u0012\t徐女士\u001a�\u0001https://img.bosszhipin.com/beijin/upload/avatar/20250423/607f1f3d68754fd07dc5b85fdd5407016b31d37626f4349b4b79ae22bb2e849703e8d1cf7cbabe61_s.jpg.webp\"\f协创软件(\u00000\u00038\u0000\u0012�\u0001\bˉ�\u000e\u0012\t曹中冉\u001a�\u0001https://img.bosszhipin.com/beijin/mcs/useravatar/20190227/a762ebf85cd2426a2c28305d816f1c019c71fb38ec54877c4e1eb109d6aec5a7_s.png\"\u0000(\u00000\u00008\u0000\u0018\u0001 �����6(ɩ��32�\u0002\b\u0007\u0010\u0001J�\u0002\n3我想要一份您的附件简历，您是否同意\u0012\\\n\u0006同意\u0012Pbosszp://bosszhipin.app/openwith?type=sendaction&uid=538962450&aid=38&extends={}\u0018\u0000\u0012\\\n\u0006拒绝\u0012Pbosszp://bosszhipin.app/openwith?type=sendaction&uid=538962450&aid=39&extends={}\u0018\u0001\u0018\u0000 \u0000(\u00022\u00008\u0000B\u0000J\u0000R\u0000X\u0000b\u0002{}j\u0000Z\u0000�\u0001\u00018\u0000@\u0000J=徐女士:我想要一份您的附件简历，您是否同意P\u0000X\u0000`\u0000h\u0000p\u0000x��\u0004�\u0001\u000f240808305944066�\u0001\r�\u0001�\u0001x5kknrTpvQXIw-M1od0iM8zaBqvfkxwDIZoPT-MIIqQf1PJueq_KPgvx98H1ODKcBnNFA2My4ZW0PI-nkM7KEK8AwK0UezKDYO2jg2QWrZpWmbgka-LspEMpWAZqRDRUuY_M",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:51:32.730Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "\b\u0001\u0012\u00031.3\u001a�\u0006\n�\u0001\b����\u0002\u0012\t徐女士\u001a�\u0001https://img.bosszhipin.com/beijin/upload/avatar/20250423/607f1f3d68754fd07dc5b85fdd5407016b31d37626f4349b4b79ae22bb2e849703e8d1cf7cbabe61_s.jpg.webp\"\f协创软件(\u00000\u00038\u0000\u0012�\u0001\bˉ�\u000e\u0012\t曹中冉\u001a�\u0001https://img.bosszhipin.com/beijin/mcs/useravatar/20190227/a762ebf85cd2426a2c28305d816f1c019c71fb38ec54877c4e1eb109d6aec5a7_s.png\"\u0000(\u00000\u00008\u0000\u0018\u0001 �����6(ɩ��32�\u0002\b\u0007\u0010\u0001J�\u0002\n3我想要一份您的附件简历，您是否同意\u0012\\\n\u0006同意\u0012Pbosszp://bosszhipin.app/openwith?type=sendaction&uid=538962450&aid=38&extends={}\u0018\u0000\u0012\\\n\u0006拒绝\u0012Pbosszp://bosszhipin.app/openwith?type=sendaction&uid=538962450&aid=39&extends={}\u0018\u0001\u0018\u0000 \u0000(\u00022\u00008\u0000B\u0000J\u0000R\u0000X\u0000b\u0002{}j\u0000Z\u0000�\u0001\u00018\u0000@\u0000J=徐女士:我想要一份您的附件简历，您是否同意P\u0000X\u0000`\u0000h\u0000p\u0000x��\u0004�\u0001\u000f240808305944066�\u0001\r�\u0001�\u0001x5kknrTpvQXIw-M1od0iM8zaBqvfkxwDIZoPT-MIIqQf1PJueq_KPgvx98H1ODKcBnNFA2My4ZW0PI-nkM7KEK8AwK0UezKDYO2jg2QWrZpWmbgka-LspEMpWAZqRDRUuY_M",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-07-31T02:51:32.741Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:52:11.561Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-07-31T02:52:11.562Z"
+      }
+    }
+  ],
+  "6a538e7ceae58a0403J539W7EFNZ:31147211": [
+    {
+      "role": "user",
+      "content": "你好，我们急招中高级前端开发工程师，如有兴趣希望可以深聊",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T01:44:56.482Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T01:44:56.490Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "外包，还考虑么",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T01:48:31.335Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？加班多吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T01:48:31.336Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "偶尔加班",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T01:49:20.331Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T01:49:45.331Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T01:49:45.333Z"
+      }
+    }
+  ],
+  "aafb17c60f1dab7703R609i8F1JQ:31147211": [
+    {
+      "role": "user",
+      "content": "请问在考虑新的工作机会吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:25:21.448Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T02:25:21.450Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "外包",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:25:29.318Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？加班多吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T02:25:29.320Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "银行项目",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:25:33.316Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "不加班几乎",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:25:36.329Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "很稳定",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:25:38.321Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "银行项目",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:25:43.328Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "不加班几乎",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:25:43.372Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "很稳定",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:25:43.386Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "咱们是外派驻场项目可以接受吗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:25:43.400Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "咱们是外派驻场项目可以接受吗",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:25:44.562Z"
+      }
+    }
+  ],
+  "fd16c956a48901dc03J70968GVJR:31147211": [
+    {
+      "role": "user",
+      "content": "Hello，曹中冉，看了你的简历，我很欣赏，想和你进一步沟通",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:48:29.332Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T02:48:29.334Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我们是外包，但项目是长期稳定的考虑吗？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:48:38.321Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？加班多吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T02:48:38.323Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "朝九晚六，周末双休，加班正常，没有高频率加吧",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T02:49:13.315Z"
+      }
+    }
+  ],
+  "0befcef968e7c06d03F-2tq0EFpX:31147211": [
+    {
+      "role": "user",
+      "content": "你现在是在哪个城市啊",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T03:04:01.420Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我看你公司名头是苏州",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T03:04:23.340Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "\b\u0001\u0012\u00031.3\u001a�\b\n�\u0001\b���\u0010\u0012\t王女士\u001ahttps://img.bosszhipin.com/beijin/upload/avatar/20200220/44847b12a271b2201e233abaa9d74791c4065779e2dc6e039293b243140657b3_s.jpg\"\u001e中电金信软件有限公司(\u00000\u00038\u0000\u0012�\u0001\bˉ�\u000e\u0012\t曹中冉\u001a�\u0001https://img.bosszhipin.com/beijin/mcs/useravatar/20190227/a762ebf85cd2426a2c28305d816f1c019c71fb38ec54877c4e1eb109d6aec5a7_s.png\"\u0000(\u00000\u00008\u0000\u0018\u0001 ������6(��ٜ�32�\u0003\b\u0003\u0010\u0001*�\u0003\u0012�\u0001\n�\u0001https://imgaz.bosszhipin.com/beijin/zp/chat/file/20250801/ff9281aff23153df26e4085976ca8464a3bbf6c4e8784d49c4065779e2dc6e039293b243140657b3_s.png.webp?auth_key=1754017440-0-ed8115e1baa02ba81HV739q_EVM~-2b5a1aafb4678c33ff7d90d92a1dd4ff\u0010�\u0001\u0018\u001f\u001a�\u0001\n�\u0001https://imgaz.bosszhipin.com/beijin/zp/chat/file/20250801/ff9281aff23153df26e4085976ca8464a3bbf6c4e8784d49c4065779e2dc6e039293b243140657b3.png.webp?auth_key=1754017440-0-ed8115e1baa02ba81HV739q_EVM~-2285ea293d07521036618629b5793a21\u0010�\u0002\u00186Z\u00008\u0000@\u0000J\u001b王女士发来一张图片P\u0000X��ԙ�7`\u0000h\u0000p\u0000x\u0000�\u0001�\u0001Vbzq1vw4GC9VA-P1fGiIqvw284yuwsWECQKY33Pac_5dbel0MMf6fsSkEsR4_aN1Uop6WZwHiuN_YQ5mAdXSv7AcLCj8lH7U5DtNJJmwpFbh_XWLUehA2pVLItVc8iRAY5s~",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T03:04:23.372Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我在北京。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T03:04:44.357Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我看你公司名头是苏州",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T03:04:45.798Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "所以问问你在哪",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T03:04:45.823Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "那你涨幅4000 面试官可能也一定能给到",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T03:05:00.329Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "那你涨幅4000 面试官可能也一定能给到",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T03:05:07.347Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "vue 2 3 都用是吧",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T03:05:15.319Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "是的，都用过。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T03:05:34.936Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "在职是不离职需要多久啊",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T03:05:55.313Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "离职需要一个月时间。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T03:06:22.496Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我看你公司是苏州名头所以我才问你",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T03:06:28.322Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T03:06:28.324Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "艾玛一个月太久了 不行",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T03:06:32.328Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T03:06:59.382Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T03:06:59.385Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "可以试试",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T03:14:35.335Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T03:14:46.912Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T03:14:46.915Z"
+      }
+    }
+  ],
+  "52399d940f8186911HN92di1ElFY:31147211": [
+    {
+      "role": "user",
+      "content": "\b\u0001\u0012\u00031.3\u001a�\u000b\n�\u0001\b���\u0002\u0012\t陆女士\u001a�\u0001https://img.bosszhipin.com/beijin/upload/avatar/20240809/607f1f3d68754fd045544911f39fbfbbb6d1003358f1a226ed7d8e4367e34a0121bc733db18d2979_s.jpg.webp\"\f瓴岳科技(\u00000\u00038\u0000\u0012�\u0001\bˉ�\u000e\u0012\t曹中冉\u001a�\u0001https://img.bosszhipin.com/beijin/mcs/useravatar/20190227/a762ebf85cd2426a2c28305d816f1c019c71fb38ec54877c4e1eb109d6aec5a7_s.png\"\u0000(\u00000\u00008\u0000\u0018\u0001 ������6(ʟ���32�\u0007\b\u0007\u0010\u0001J�\u0006\n3我想要一份您的附件简历，您是否同意\u0012�\u0002\n\u0006同意\u0012�\u0002bosszp://bosszhipin.app/openwith?type=sendaction&uid=582509874&aid=38&extends={\"weinai\":true,\"geekBombPro\":true,\"jobId\":377258238,\"expectId\":1101134221,\"userItemId\":350355148,\"extendBtn\":true,\"extendLeftButton\":{\"type\":1,\"clicked\":false},\"extendRightButton\":{\"type\":2,\"clicked\":false}}\u0018\u0000\u0012�\u0002\n\u0006拒绝\u0012�\u0002bosszp://bosszhipin.app/openwith?type=sendaction&uid=582509874&aid=39&extends={\"weinai\":true,\"geekBombPro\":true,\"jobId\":377258238,\"expectId\":1101134221,\"userItemId\":350355148,\"extendBtn\":true,\"extendLeftButton\":{\"type\":1,\"clicked\":false},\"extendRightButton\":{\"type\":2,\"clicked\":false}}\u0018\u0001\u0018\u0000 \u0000(\u00022\u00008\u0000B\u0000J\u0000R\u0000X\u0000b�\u0001{\"jobId\":377258238,\"extendLeftButton\":{\"type\":1,\"clicked\":false},\"extendRightButton\":{\"type\":2,\"clicked\":false},\"userItemId\":350355148,\"extendBtn\":true,\"geekBombPro\":true,\"weinai\":true,\"expectId\":1101134221}j\u0000Z\u0000�\u0001\u00018\u0000@\u0000J=陆女士:我想要一份您的附件简历，您是否同意P����\u0001X\u0000`\u0000h\u0000p\u0000x��\u0004�\u0001\u000f241169343898881�\u0001�\u0002�\u0001�\u0001IsZbxMEgWEY3x-B13BvSA5rn7zLBLTO7S9Swt3km5n5bvdc03WesD2WJvhmX2qKo-8J2hYA8N_A3Z5NXXMKkZvAmbgBqK4sd4HnYQ0adncrwRcWz0VJR08AbIO4QlLxiXINN",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T03:20:36.366Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T03:20:36.368Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "[牛][牛]",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T03:20:36.387Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "曹中冉，我对你的经历很感兴趣，方便详细说说么？",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T03:20:36.461Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "这个岗位是自研的吗？我比较看重这点。我有6年前端经验，主要技术栈是Vue、React、Node.js，做过微信小程序，目前在用这些技术栈做开发。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T03:22:07.827Z"
+      }
+    }
+  ],
+  "0a13c61b63d57bb303J-3tm6ElBW:31147211": [
+    {
+      "role": "user",
+      "content": "你好，看过你的简历，觉得蛮合适的，期待和你聊一下",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T06:27:46.380Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T06:27:46.383Z"
+      }
+    }
+  ],
+  "c175ad2f334fe11803J42924GVJU:31147211": [
+    {
+      "role": "user",
+      "content": "国企直签，要求统招985,211本科或硕士学历，不限制具体行业，技术硬可放宽到一本\n\n 月薪18k-25k（年终奖，其他奖金另计）\n技术型管理岗：开发人员看重技术及管理能力",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T07:40:19.358Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T07:40:19.365Z"
+      }
+    }
+  ],
+  "299bf4e79c9efae103J-2di_FVFX:31147211": [
+    {
+      "role": "user",
+      "content": "不是",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T08:32:03.263Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "不是",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T08:32:03.302Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "不是",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T08:32:03.355Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T08:32:19.225Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T08:32:19.228Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我们公司还在招测试工程师和前端工程师",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T08:32:32.179Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我们公司还在招测试工程师和前端工程师",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T08:32:32.188Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我们公司还在招测试工程师和前端工程师",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T08:32:32.198Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "测试工程师不考虑。前端岗位能具体说说吗？比如是否自研、工作地点。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T08:33:20.794Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T08:33:20.796Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "是自研，非外包喔",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T08:34:13.180Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？加班多吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T08:34:13.183Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "是自研，非外包喔",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T08:34:13.202Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "工作地点在哪里？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T08:35:16.181Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "正常工作时间是早9晚6点半，午休1个半小时，如果工作不忙的话8点多是可以走的喔，但公司规定每个月的最后一个周六是加班日",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T08:35:44.185Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "正常工作时间是早9晚6点半，午休1个半小时，如果工作不忙的话8点多是可以走的喔，但公司规定每个月的最后一个周六是加班日",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T08:35:44.219Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "工作地点是哪里？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T08:36:21.120Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T08:36:22.181Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T08:36:22.193Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我期望在北京、天津或苏州工作。您那边的地点是？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T08:37:00.865Z"
+      }
+    }
+  ],
+  "d31d2c112d25202a03J63ti5E1NR:31147211": [
+    {
+      "role": "user",
+      "content": "方便相互了解一下吗？很看好你的能力。",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:31:28.225Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T09:31:28.228Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "方便相互了解一下吗？很看好你的能力。",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:31:28.283Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，相互了解没问题。我期望是自研岗位。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T09:32:03.950Z"
+      }
+    }
+  ],
+  "bfd743f1ce9028611HN53tS7EFBW:31147211": [
+    {
+      "role": "user",
+      "content": "你好，看过你的简历，觉得蛮合适的，期待和你聊一下",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:41:39.230Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T09:41:39.233Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "你好，看过你的简历，觉得蛮合适的，期待和你聊一下",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:41:39.354Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "是的，我期望找自研岗位。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T09:42:00.326Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "外包驻场 非自研",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:42:47.182Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问工作节奏怎么样？加班多吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T09:42:47.189Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "外包驻场 非自研",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:42:47.216Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "外包驻场 非自研",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:42:47.230Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T09:43:18.635Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T09:43:18.638Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "驻场农业银行",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:43:27.185Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T09:44:01.133Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "暂时不考虑哈，有机会再合作",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T09:44:01.138Z"
+      }
+    }
+  ],
+  "400359cd154b32d703B42tS-F1BT:31147211": [
+    {
+      "role": "user",
+      "content": "是的，前面似乎也沟通过",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:44:14.171Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "是的，前面似乎也沟通过",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:44:14.189Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "是的，前面似乎也沟通过",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:44:14.200Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "近40人",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:44:29.182Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "近40人",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:44:29.201Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，了解了团队规模。我确认参加周五下午的线下面试。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T09:45:13.984Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "待遇具体面试时与负责人沟通",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:46:11.188Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "待遇具体面试时与负责人沟通",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:46:11.204Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，收到。我参加周五下午的面试，具体时间您定。待遇面谈没问题。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T09:46:27.807Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "我发邀约",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:46:34.178Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，收到。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T09:47:08.271Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "约的时间往后些，方便你安排",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:47:19.177Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，您看下午4点后方便吗？我这边时间可以协调。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T09:47:29.547Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "那最好能带上相关资料原件",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:47:34.182Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "那最好能带上相关资料原件",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:47:34.194Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "也可以的",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:47:39.175Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，我等您发具体邀约。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T09:48:09.937Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，当天过来就行",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:48:12.180Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "好的，我会准时参加面试。",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T09:48:24.023Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "届时见",
+      "metadata": {
+        "sender": "Boss/HR",
+        "agent": false,
+        "platform": "Boss直聘",
+        "timestamp": "2025-08-01T09:48:32.175Z"
+      }
+    },
+    {
+      "role": "user",
+      "content": "请问这个岗位是自研岗位吗？",
+      "metadata": {
+        "agent": true,
+        "human_principal": "曹中冉",
+        "generator": "deepseek-reasoner",
+        "timestamp": "2025-08-01T09:48:32.178Z"
+      }
+    }
+  ]
+}
